@@ -1,2 +1,4 @@
 gorevler.json
 .DS_Store
+.env
+.venv/
